@@ -4,7 +4,7 @@
 
 ### Added
 
-- Nothing yet!
+- [SQLite 3.45 Dialect] Add support for SQLite 3.45 JSONB functions and operators. Built-in JSON functions and `json_each` / `json_tree` are included directly in `sqlite-3-45-dialect`, so `sqlite-json-module` is no longer required; see #4851 and #5783 (#6404 by @LouisLou2)
 
 ### Changed
 
@@ -16,6 +16,7 @@
 - [Gradle Plugin] Configuration.visible property no longer has any effect. The property is now deprecated and will be removed in Gradle 11 (#6394 by @griffio)
 - [IntelliJ Plugin] Fixes join inspection showing a false positive (#6398 by @griffio)
 - [JDBC Driver] Fix leaking connections on commit/rollback failure (#6401 by @tKe)
+- [Runtime] Keep the enclosing transaction active when a nested `noEnclosing = true` call throws in `TransacterImpl` or `SuspendingTransacterImpl`, and stop `AndroidSqliteDriver` from leaving a stale current transaction when opening the database or starting a transaction throws (#6406 by @kigawas)
 
 ## [2.4.1] - 2026-10-06
 [2.4.1]: https://github.com/sqldelight/sqldelight/releases/tag/2.4.1
