@@ -21,13 +21,13 @@ kotlin-test-junit = { module = "org.jetbrains.kotlin:kotlin-test-junit", version
 kotlin-test-js = { module = "org.jetbrains.kotlin:kotlin-test-js", version.ref = "kotlin" }
 kotlin-plugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
 
-kotlinx-browser = "org.jetbrains.kotlinx:kotlinx-browser:0.3"
+kotlinx-browser = "org.jetbrains.kotlinx:kotlinx-browser:0.6.1"
 
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinx-coroutines" }
 kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "kotlinx-coroutines" }
 kotlinx-coroutines-reactive = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-reactive", version.ref = "kotlinx-coroutines" }
 
-kotlinx-serialization-json = "org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0"
+kotlinx-serialization-json = "org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0"
 
 android-plugin = { module = "com.android.tools.build:gradle", version.ref = "agp" }
 android-pluginApi = { module = "com.android.tools.build:gradle-api", version.ref = "agp" }
@@ -65,11 +65,11 @@ intellij-util = { module = "com.jetbrains.intellij.platform:util", version.ref =
 
 sqlPsi = { module = "dev.lysine.sql-psi:core", version.ref = "sqlPsi" }
 sqlPsiEnvironment = { module = "dev.lysine.sql-psi:environment", version.ref = "sqlPsi" }
-robolectric = { module = "org.robolectric:robolectric", version = "4.17" }
+robolectric = { module = "org.robolectric:robolectric", version = "4.18.1" }
 rxJava2 = { module = "io.reactivex.rxjava2:rxjava", version = "2.2.21" }
 rxJava3 = { module = "io.reactivex.rxjava3:rxjava", version = "3.1.12" }
-sqliteJdbc = { module = "org.xerial:sqlite-jdbc", version = "3.53.4.0" }
-postgresJdbc = { module = "org.postgresql:postgresql", version = "42.7.14" }
+sqliteJdbc = { module = "org.xerial:sqlite-jdbc", version = "3.55.0.0" }
+postgresJdbc = { module = "org.postgresql:postgresql", version = "42.7.15" }
 mysqlJdbc = { module = "mysql:mysql-connector-java", version = "8.0.33" }
 
 schemaCrawler-tools = { module = "us.fatehi:schemacrawler-tools", version.ref = "schemaCrawler" }
@@ -81,7 +81,7 @@ stately-concurrency = { module = "co.touchlab:stately-concurrency", version = "2
 
 testhelp = { module = "co.touchlab:testhelp", version = "0.6.13" }
 burst = { module = "com.squareup.burst:burst-junit4", version = "1.2.0" }
-testParameterInjector = { module = "com.google.testparameterinjector:test-parameter-injector", version = "1.23" }
+testParameterInjector = { module = "com.google.testparameterinjector:test-parameter-injector", version = "1.25" }
 
 r2dbc = { module = "io.r2dbc:r2dbc-spi", version = "1.0.0.RELEASE" }
 testContainers-mysql = { module = "org.testcontainers:mysql", version.ref = "testContainers" }
@@ -104,10 +104,10 @@ kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 kotlin-plugin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
 dokka = { id = "org.jetbrains.dokka", version.ref = "dokka" }
-intellij = { id = "org.jetbrains.intellij.platform", version = "2.19.0" }
+intellij = { id = "org.jetbrains.intellij.platform", version = "2.20.1" }
 grammarKitComposer = { id = "app.cash.grammarkit-composer", version = "0.2.0" }
 publish = { id = "com.vanniktech.maven.publish", version = "0.37.0" }
-spotless = { id = "com.diffplug.spotless", version = "8.10.3" }
+spotless = { id = "com.diffplug.spotless", version = "8.12.0" }
 changelog = { id = "org.jetbrains.changelog", version = "2.5.0" }
 shadow = "com.gradleup.shadow:9.6.1"
 binaryCompatibilityValidator = { id = "org.jetbrains.kotlinx.binary-compatibility-validator", version = "0.18.2" }
